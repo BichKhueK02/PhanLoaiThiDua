@@ -1,0 +1,484 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lich-su-phat-trien-cua-sql-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\lich-su-phat-trien-cua-sql-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519055682987_26cd2b4b2043c9b5e729cd94096e861d" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519055682987_26cd2b4b2043c9b5e729cd94096e861d.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519077433746_463da344cc2c20336ecca504e96ff6d6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519077433746_463da344cc2c20336ecca504e96ff6d6.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6565592174057_349646106c2757dca415144b116f80a3-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6565592174057_349646106c2757dca415144b116f80a3-removebg-preview.ico;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519058990955_3556a22075c0ca2a261db7efdccb8e61" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\z6519058990955_3556a22075c0ca2a261db7efdccb8e61.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="correct" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\correct.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ICON_ADMIN-removebg-preview4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\ICON_ADMIN-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6566716031096_d6f11ecd89a21e854c88108f3f1ed472-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6566716031096_d6f11ecd89a21e854c88108f3f1ed472-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="off" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\off.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ICON_ADMIN-removebg-preview5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\ICON_ADMIN-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Pelfusion-Flat-Folder-Download-Folder1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Pelfusion-Flat-Folder-Download-Folder.512.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="PC-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\PC-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="thi đua1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\thi đua.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icon_save" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\icon_save.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ICON_ADMIN-removebg-preview1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\ICON_ADMIN-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="LaCo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\LaCo.ico;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kien" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\kien.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="excel1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\excel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ICON_ADMIN-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\ICON_ADMIN-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519286281992_d120d73ee921d020fa48b3f81068f3c7" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519286281992_d120d73ee921d020fa48b3f81068f3c7.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ICON_ADMIN-removebg-preview3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\ICON_ADMIN-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="help2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\help2.ico;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6500737087699_facacc176aa12edc3937dba489a5c069-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\z6500737087699_facacc176aa12edc3937dba489a5c069-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519281226560_46918a10657f6c8cfc1e4fb6f90d66a0-removebg-preview1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519281226560_46918a10657f6c8cfc1e4fb6f90d66a0-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="word1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\word.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="check (1)1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\check (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="excel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\excel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="correct2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\correct1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Microsoft_Access_2013-2019_logo1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Microsoft_Access_2013-2019_logo.svg-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="check (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\check (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6516082633128_ebbf5bff6b763800d8daf29bc507a32a-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6516082633128_ebbf5bff6b763800d8daf29bc507a32a-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519281226560_46918a10657f6c8cfc1e4fb6f90d66a0-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519281226560_46918a10657f6c8cfc1e4fb6f90d66a0-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview (1)1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kisspng-microsoft-excel-computer-icons-microsoft-office-cl-5b090928c9e940.473004721527318824827-removebg-preview (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\kisspng-microsoft-excel-computer-icons-microsoft-office-cl-5b090928c9e940.473004721527318824827-removebg-preview (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Microsoft_Access_2013-2019_logo.svg-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Microsoft_Access_2013-2019_logo.svg-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="check1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\check.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519072813045_b5d3b5bfe7ae945d7234f07df479db72" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519072813045_b5d3b5bfe7ae945d7234f07df479db72.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519286281992_d120d73ee921d020fa48b3f81068f3c72" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519286281992_d120d73ee921d020fa48b3f81068f3c7.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pass-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\pass-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="nhaphathanh-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\nhaphathanh-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="check" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\check.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519021472839_ae50da2701d940d80bbfc73c509076a5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519021472839_ae50da2701d940d80bbfc73c509076a5.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="nhaphathanh-removebg-preview1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\nhaphathanh-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="telegram" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\telegram.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="thi đua" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\thi đua.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="close" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\close.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ICON_ADMIN-removebg-preview2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\ICON_ADMIN-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="thi đua 21" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\thi đua 2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Picture1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Picture1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="help-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\help-removebg-preview.ico;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519058990955_3556a22075c0ca2a261db7efdccb8e613" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519058990955_3556a22075c0ca2a261db7efdccb8e61.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="17e16cbb2fad04bd89f6b4fa7d3eabb8-removebg-preview2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\17e16cbb2fad04bd89f6b4fa7d3eabb8-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="word2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\word.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="correct3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\correct.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6479622432130_45d5d9a28073916d18014913cee298cb-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6479622432130_45d5d9a28073916d18014913cee298cb-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6523826145312_8348dd21031f33a84f6e94d266a8e327-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6523826145312_8348dd21031f33a84f6e94d266a8e327-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Microsoft_Access_2013-2019_logo3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Microsoft_Access_2013-2019_logo.svg-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pass-removebg-preview1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\pass-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6520293111825_f354c757efb5a2ca89052eee79b2b378-removebg-preview1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6520293111825_f354c757efb5a2ca89052eee79b2b378-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6433325828702_dd91274fa5f78a96169f8c12b20d47fe" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\z6433325828702_dd91274fa5f78a96169f8c12b20d47fe.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519028082240_754970953bacff9d217c53a1d5ac853e" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519028082240_754970953bacff9d217c53a1d5ac853e.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="excel3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\excel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6520293111825_f354c757efb5a2ca89052eee79b2b378-removebg-preview2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6520293111825_f354c757efb5a2ca89052eee79b2b378-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="nhac-hoi-5-2962" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\nhac-hoi-5-2962.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="logo-la-co-03-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\logo-la-co-03-removebg-preview.ico;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519077433746_463da344cc2c20336ecca504e96ff6d62" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519077433746_463da344cc2c20336ecca504e96ff6d6.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Justicon-Free-Simple-Line-Office-Banking-Finance-Bank-Accounting.512" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Justicon-Free-Simple-Line-Office-Banking-Finance-Bank-Accounting.512.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="desktop" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\desktop.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="desktop1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\desktop.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6479622432130_45d5d9a28073916d18014913cee298cb" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\z6479622432130_45d5d9a28073916d18014913cee298cb.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Pelfusion-Flat-Folder-Download-Folder.512" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Pelfusion-Flat-Folder-Download-Folder.512.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6566716031096_d6f11ecd89a21e854c88108f3f1ed472-removebg-preview1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6566716031096_d6f11ecd89a21e854c88108f3f1ed472-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="thi đua 2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\thi đua 2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ii" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\ii.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="thi đua2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\thi đua.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Office-Banking-Finance-Bank-Accounting-icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Office-Banking-Finance-Bank-Accounting-icon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519058990955_3556a22075c0ca2a261db7efdccb8e612" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519058990955_3556a22075c0ca2a261db7efdccb8e61.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="PC-removebg-preview1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\PC-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="excel4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\excel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="images17330531-1712228916237421894698" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\images17330531-1712228916237421894698.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6520293111825_f354c757efb5a2ca89052eee79b2b378-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6520293111825_f354c757efb5a2ca89052eee79b2b378-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="nhaphathanh" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\nhaphathanh.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="correct1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\correct.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="KHOI PHUC" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\KHOI PHUC.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519077433746_463da344cc2c20336ecca504e96ff6d61" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519077433746_463da344cc2c20336ecca504e96ff6d6.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6538321939829_df8bbfb8d15f4dce3b04148562a9bad1-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6538321939829_df8bbfb8d15f4dce3b04148562a9bad1-removebg-preview.ico;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview (1)4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6566716031096_d6f11ecd89a21e854c88108f3f1ed472-removebg-preview3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6566716031096_d6f11ecd89a21e854c88108f3f1ed472-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="telegram1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\telegram.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Elegantthemes-Beautiful-Flat-Power.1024" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Elegantthemes-Beautiful-Flat-Power.1024.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="17e16cbb2fad04bd89f6b4fa7d3eabb8-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\17e16cbb2fad04bd89f6b4fa7d3eabb8-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="excel2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\excel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="excel5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\excel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="profile" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\profile.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="desktop2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\desktop.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="RazorSQL-mac-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\RazorSQL-mac-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="off-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\off-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="word" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\word.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="excel6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\excel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519289328679_932f16cc34d8df9584c0652b27e7d5da" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519289328679_932f16cc34d8df9584c0652b27e7d5da.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Trayse101-Basic-Filetypes-2-Docx.256" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Trayse101-Basic-Filetypes-2-Docx.256.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="17e16cbb2fad04bd89f6b4fa7d3eabb8-removebg-preview1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\17e16cbb2fad04bd89f6b4fa7d3eabb8-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iii" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\iii.ico;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pass-removebg-preview2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\pass-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6441186239789_ccf0c5ffb07431edf38bd451a374456d" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\z6441186239789_ccf0c5ffb07431edf38bd451a374456d.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6566716031096_d6f11ecd89a21e854c88108f3f1ed472-removebg-preview2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6566716031096_d6f11ecd89a21e854c88108f3f1ed472-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6460733520536_f8cde5f963186f3659b4bf886ce5c16b" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\z6460733520536_f8cde5f963186f3659b4bf886ce5c16b.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519286281992_d120d73ee921d020fa48b3f81068f3c71" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519286281992_d120d73ee921d020fa48b3f81068f3c7.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview (1)3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6516082633128_ebbf5bff6b763800d8daf29bc507a32a-removebg-preview1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6516082633128_ebbf5bff6b763800d8daf29bc507a32a-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="kisspng-microsoft-excel-computer-icons-microsoft-office-cl-5b090928c9e9401" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\kisspng-microsoft-excel-computer-icons-microsoft-office-cl-5b090928c9e940.473004721527318824827-removebg-preview (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6519058990955_3556a22075c0ca2a261db7efdccb8e611" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6519058990955_3556a22075c0ca2a261db7efdccb8e61.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Microsoft_Access_2013-2019_logo2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Microsoft_Access_2013-2019_logo.svg-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Office-Banking-Finance-Bank-Accounting-icon1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Office-Banking-Finance-Bank-Accounting-icon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="check (1)2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\check (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview (1)2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\z6433325828702_dd91274fa5f78a96169f8c12b20d47fe-removebg-preview (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Microsoft 365 Logo PNG" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Microsoft 365 Logo PNG.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Logo_Ban_TĐ-KT_TW-removebg-preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Logo_Ban_TĐ-KT_TW-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Logo_Ban_TĐ-KT_TW-removebg-preview1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Item\Logo_Ban_TĐ-KT_TW-removebg-preview.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>
